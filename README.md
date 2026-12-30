@@ -27,6 +27,7 @@ $JAVA_HOME/bin/javac -d . PrimalityTest.java FactorizationUtils.java Factorize.j
 # Run the factorization program
 $JAVA_HOME/bin/java org.swesonga.math.Factorize -threads matchcpus -number 4388802055429773100203726550535118822125
 $JAVA_HOME/bin/java org.swesonga.math.Factorize -radix utf8 -number "Hello World"
+$JAVA_HOME/bin/java -XX:+UseZGC -Xlog:gc*:gc.log org.swesonga.math.Factorize -radix utf8 -number "Using ZGC with GC logging enabled."
 
 # Alternative that does not depend on the CLASSPATH environment variable
 $JAVA_HOME/bin/java -cp ~/java/commons-cli-1.9.0/commons-cli-1.9.0.jar:. org.swesonga.math.Factorize -number 4388802055429773100203726550535118822125 -threads matchcpus
@@ -42,7 +43,7 @@ set JAVA_HOME=C:/java/forks/openjdk/jdk/build/windows-x86_64-server-slowdebug/jd
 
 %JAVA_HOME%/bin/javac -d . PrimalityTest.java FactorizationUtils.java Factorize.java ExecutionMode.java FactorizationArguments.java FactorizationArgumentParser.java
 %JAVA_HOME%/bin/java org.swesonga.math.Factorize -threads matchcpus -number 4388802055429773100203726550535118822125
-%JAVA_HOME%/bin/java org.swesonga.math.Factorize -radix utf8 -number "Hello World"
+%JAVA_HOME%/bin/java -XX:+UseZGC -Xlog:gc*:gc.log org.swesonga.math.Factorize -radix utf8 -number "Using ZGC with GC logging enabled."
 
 :: Alternative that does not depend on the CLASSPATH environment variable
 %JAVA_HOME%/bin/java -cp C:/java/commons-cli-1.9.0/commons-cli-1.9.0.jar;. org.swesonga.math.Factorize -number 4388802055429773100203726550535118822125 -threads matchcpus
