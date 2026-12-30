@@ -19,8 +19,8 @@ To compile in bash from directory containing this file:
 
 ```
 cd java/project/src/main/java/org/swesonga/math
-export CLASSPATH=~/java/commons-cli-1.9.0/commons-cli-1.9.0.jar:.
-export JAVA_HOME=~/java/binaries/jdk/x64/jdk-21.0.2+13
+export CLASSPATH=~/java/binaries/apache/commons-cli-1.11.0/commons-cli-1.11.0.jar:.
+export JAVA_HOME=~/java/binaries/jdk/x64/jdk-25.0.5.1+2
 export JAVA_HOME=~/java/forks/openjdk/jdk/build/linux-x86_64-server-slowdebug/jdk
 $JAVA_HOME/bin/javac -d . PrimalityTest.java FactorizationUtils.java Factorize.java ExecutionMode.java FactorizationArguments.java FactorizationArgumentParser.java
 
@@ -35,8 +35,8 @@ In the Windows command prompt:
 
 ```
 cd java/project/src/main/java/org/swesonga/math
-set CLASSPATH=C:/java/commons-cli-1.9.0/commons-cli-1.9.0.jar;.
-set JAVA_HOME=C:/java/binaries/jdk/x64/jdk-21.0.1+12
+set CLASSPATH=C:/java/binaries/apache/commons-cli-1.11.0/commons-cli-1.11.0.jar;.
+set JAVA_HOME=C:/java/binaries/jdk/x64/jdk-25.0.5.1+2
 set JAVA_HOME=C:/java/forks/openjdk/jdk/build/windows-x86_64-server-slowdebug/jdk
 
 %JAVA_HOME%/bin/javac -d . PrimalityTest.java FactorizationUtils.java Factorize.java ExecutionMode.java FactorizationArguments.java FactorizationArgumentParser.java
